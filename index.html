@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mi Primer Click</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&family=Poppins:wght@600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <h1>Mi Primer Click</h1>
+    <nav>
+      <button onclick="showTab('inicio')">Inicio</button>
+      <button onclick="showTab('cursos')">Cursos</button>
+      <button onclick="showTab('actividades')">Actividades</button>
+      <button onclick="showTab('chat')">Chat</button>
+      <button onclick="showTab('galeria')">Galería</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="tab active">
+      <h2>Bienvenido a Mi Primer Click</h2>
+      <p>Este sitio está diseñado para ayudarte a aprender tecnología paso a paso. Aquí encontrarás cursos básicos, actividades interactivas y un espacio para compartir con otros usuarios. ¡Tu primer clic hacia el mundo digital comienza aquí!</p>
+      <div class="icon">🧓💻</div>
+    </section>
+
+    <section id="cursos" class="tab">
+      <h2>Aprende con nuestros cursos</h2>
+      <ul>
+        <li>
+          <strong>📱 Curso 1: Cómo usar tu celular</strong><br>
+          Aprende a encenderlo, desbloquearlo, hacer llamadas, enviar mensajes, ajustar volumen y conectarte a Wi-Fi.  
+          <br><em>Ejemplo:</em> Mantén presionado el botón lateral para encender. Toca el ícono de teléfono para llamar.
+        </li>
+        <li>
+          <strong>🌐 Curso 2: Qué es internet y cómo usarlo</strong><br>
+          Descubre cómo abrir páginas web, buscar en Google y navegar de forma segura.  
+          <br><em>Ejemplo:</em> Abre el navegador (Chrome), escribe “noticias” y presiona Enter.
+        </li>
+        <li>
+          <strong>✉️ Curso 3: Cómo crear una cuenta de correo</strong><br>
+          Te guiamos paso a paso para registrarte, enviar correos y adjuntar archivos.  
+          <br><em>Ejemplo:</em> Ve a gmail.com, haz clic en “Crear cuenta”, escribe tu nombre y elige una contraseña.
+        </li>
+        <li>
+          <strong>🖥️ Curso 4: Cómo navegar en línea</strong><br>
+          Usa navegadores, pestañas, favoritos y aprende a evitar sitios peligrosos.  
+          <br><em>Ejemplo:</em> Haz clic en el ícono de estrella para guardar tu página favorita.
+        </li>
+      </ul>
+    </section>
+
+    <section id="actividades" class="tab">
+      <h2>Pruébalo aprendido</h2>
+      <p>Selecciona la respuesta correcta:</p>
+      <div class="game">
+        <button onclick="checkAnswer('correct')">📱 WhatsApp</button>
+        <button onclick="checkAnswer('wrong')">🧹 Escoba</button>
+        <button onclick="checkAnswer('wrong')">🍳 Sartén</button>
+      </div>
+      <p id="game-result"></p>
+
+      <h3>Arrastra para formar la palabra:</h3>
+      <p><strong>Perfil</strong></p>
+      <div class="drag-area">
+        <div draggable="true" class="drag">👤</div>
+        <div draggable="true" class="drag">📧</div>
+        <div draggable="true" class="drag">📷</div>
+      </div>
+
+      <h3>Memorama digital</h3>
+      <p>Haz clic en dos íconos iguales:</p>
+      <div class="memory-game">
+        <button onclick="matchIcon(this)">📱</button>
+        <button onclick="matchIcon(this)">📧</button>
+        <button onclick="matchIcon(this)">📱</button>
+        <button onclick="matchIcon(this)">📧</button>
+      </div>
+    </section>
+
+    <section id="chat" class="tab">
+      <h2>Únete a nuestro chat grupal</h2>
+      <div class="chat-box">
+        <div class="message"><strong>Ana:</strong> Hola, ¿cómo están?</div>
+        <div class="message"><strong>Luis:</strong> Aprendiendo a usar el correo 😊</div>
+        <div class="message"><strong>Tú:</strong> <input type="text" placeholder="Escribe tu mensaje..." /></div>
+      </div>
+      <button onclick="alert('Tu mensaje fue enviado.')">Enviar</button>
+    </section>
+
+    <section id="galeria" class="tab">
+      <h2>Explora nuestra galería</h2>
+      <p>Descubre momentos, logros y ejemplos visuales de personas que han dado su primer clic.</p>
+      <div class="gallery">
+        <div class="icon">👵📱</div>
+        <div class="icon">🧓🖥️</div>
+        <div class="icon">👩‍🏫💡</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Mi Primer Click. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
